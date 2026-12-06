@@ -1,7 +1,0 @@
-# Semua paket ini sudah terpasang di Google Colab; tidak perlu pip install di sana.
-pandas>=2.0
-numpy>=1.24
-openpyxl>=3.1
-scikit-learn>=1.3   # Isolation Forest
-matplotlib>=3.7     # grafik di notebook
-plotly>=5.20        # opsional: grafik interaktif plot_temperature_trends()
