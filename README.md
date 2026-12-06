@@ -8,7 +8,6 @@ coal yard CFSPP Palu-3. Model ini menggabungkan **machine learning (unsupervised
 (perpindahan panas dan kinetika reaksi). Notebook dapat dijalankan langsung dan *reproducible* di Google Colab
 dengan **Runtime → Run all**.
 
-> Dibuat sebagai tugas pengganti UAS. Domain: **Process Safety**, yaitu deteksi anomali proses dan perilaku kebakaran (spontaneous combustion).
 
 ---
 
